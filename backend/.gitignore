@@ -1,0 +1,9 @@
+
+# NestJS Observe key pair
+node_modules/
+.next/
+dist/
+.env
+.env.local
+coverage/
+*.log
